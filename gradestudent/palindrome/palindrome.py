@@ -1,9 +1,13 @@
 import sys
-if len (sys.argv) == 2:
-    text = sys.argv[0]
-else :
-    text = "ram"
-if text == text[:: -1]:
-    print(f"{"ram"} is a palindrome")  
+
+# Check if input is passed from Jenkins or command line
+if len(sys.argv) == 2:
+    text = sys.argv[1]   # Correct argument index
 else:
-    print(f"{"ram"} is not a palindrome")
+    text = "ram"         # Default value
+
+# Palindrome check
+if text == text[::-1]:
+    print(f"{text} is a palindrome")
+else:
+    print(f"{text} is not a palindrome")
